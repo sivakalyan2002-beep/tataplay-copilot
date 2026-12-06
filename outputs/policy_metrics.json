@@ -1,0 +1,14 @@
+{
+  "total": 16,
+  "correct": 15,
+  "accuracy": 0.9375,
+  "supported_accuracy": 0.9166666666666666,
+  "unsupported_abstention": 1.0,
+  "retrieval_recall_at_3": 1.0,
+  "usage": {
+    "requests": 14,
+    "retries": 1,
+    "prompt_tokens": 1332,
+    "completion_tokens": 344
+  }
+}

@@ -1,0 +1,72 @@
+Query 1
+   plan_name  subscribers  churn_pct  monthly_revenue
+  Basic Lite          304      26.32            68238
+       Basic          521      25.72           170185
+    Standard          573      22.86           280650
+ Standard HD          420      20.48           270249
+     Premium          354      16.10           303622
+Premium Plus          228      11.40           244579
+Total rows: 6
+Query 2
+     city  subscribers  churned  churn_pct
+  Chennai          391       95      24.30
+Hyderabad          262       63      24.05
+Bengaluru          386       83      21.50
+   Mumbai          524      112      21.37
+     Pune          245       51      20.82
+    Delhi          436       84      19.27
+  Kolkata          156       26      16.67
+Total rows: 7
+Query 3
+  month  attempts  successes  successful_revenue
+2025-10      1967       1711            982110.0
+2025-11      2057       1825           1041122.0
+2025-12      2144       1897           1077366.0
+2026-01      2217       1938           1086415.0
+2026-02      2268       2005           1117929.0
+2026-03      2332       2066           1152631.0
+Total rows: 6
+Query 4
+payment_mode auto_renew  subscribers  churn_pct
+        Cash         No          458      35.37
+     Unknown         No           56      28.57
+        Card         No          149      28.19
+         UPI         No          583      26.42
+  NetBanking         No          109      23.85
+  NetBanking        Yes           99      13.13
+        Card        Yes          276      13.04
+     Unknown        Yes           58      10.34
+         UPI        Yes          612       9.64
+Total rows: 9
+Query 5
+ failed_recharges  subscribers  churn_pct
+                0         1372      14.07
+                1          719      25.59
+                2          240      36.67
+                3           55      67.27
+                4           12      83.33
+                5            2     100.00
+Total rows: 6
+Query 6
+subscriber_id      city plan_id  support_calls_90d  failed_recharges
+      TP01570   Chennai     P02                  6                 4
+      TP02346    Mumbai     P05                  6                 4
+      TP00770     Delhi     P06                  6                 3
+      TP01861     Delhi     P03                  6                 3
+      TP02113 Bengaluru     P03                  6                 3
+      TP02380     Delhi     P03                  6                 3
+      TP00241   Chennai     P03                  6                 2
+      TP00309      Pune     P04                  6                 2
+      TP00405      Pune     P03                  6                 2
+      TP00532    Mumbai     P02                  6                 2
+      TP00696   Chennai     P06                  6                 2
+      TP00807   Chennai     P06                  6                 2
+      TP00947 Bengaluru     P02                  6                 2
+      TP01347      Pune     P03                  6                 2
+      TP01560   Kolkata     P02                  6                 2
+      TP01876      Pune     P05                  6                 2
+      TP01922   Chennai     P01                  6                 2
+      TP02186   Kolkata     P02                  6                 2
+      TP02224 Hyderabad     P04                  6                 2
+      TP00077    Mumbai     P03                  6                 1
+Total rows: 20

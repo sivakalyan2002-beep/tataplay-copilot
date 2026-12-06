@@ -1,0 +1,5 @@
+ticket_id,true_category,zero_shot,few_shot,extraction_valid,retry,error,extracted_json
+T0018,billing,billing,billing,False,1,Invalid after retry; human review required,null
+T0059,signal,billing,billing,False,1,Invalid after retry; human review required,null
+T0104,billing,billing,billing,False,1,Invalid after retry; human review required,null
+T0141,billing,billing,billing,False,1,Invalid after retry; human review required,null

@@ -1,0 +1,57 @@
+{
+  "selected_model": "Random Forest",
+  "threshold": 0.3,
+  "cv": [
+    {
+      "model": "Logistic Regression",
+      "params": {
+        "classifier__C": 0.1
+      },
+      "cv_auc": 0.8480354267550855
+    },
+    {
+      "model": "Random Forest",
+      "params": {
+        "classifier__max_depth": 5,
+        "classifier__min_samples_leaf": 2
+      },
+      "cv_auc": 0.8387005139971698
+    }
+  ],
+  "validation": {
+    "model": "Random Forest",
+    "threshold": 0.3,
+    "accuracy": 0.8166666666666667,
+    "precision": 0.5539568345323741,
+    "recall": 0.7475728155339806,
+    "f1": 0.6363636363636364,
+    "roc_auc": 0.8492184079730112,
+    "tn": 315,
+    "fp": 62,
+    "fn": 26,
+    "tp": 77,
+    "cost": 49800
+  },
+  "test": {
+    "accuracy": 0.8166666666666667,
+    "precision": 0.556390977443609,
+    "recall": 0.7184466019417476,
+    "f1": 0.6271186440677966,
+    "roc_auc": 0.8694084623110401,
+    "tn": 318,
+    "fp": 59,
+    "fn": 29,
+    "tp": 74,
+    "cost": 52500
+  },
+  "test_gate_pass": true,
+  "split_sizes": [
+    1440,
+    480,
+    480
+  ],
+  "excluded_leakage": [
+    "closure_request_logged",
+    "next_cycle_recharge_inr"
+  ]
+}
